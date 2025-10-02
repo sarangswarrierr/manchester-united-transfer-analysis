@@ -100,9 +100,9 @@ The analysis identified **Pierre Højbjerg** and **João Neves** as top midfield
 
 ## 👨‍💻 Author
 
-**Your Name**  
-Data Analytics Student | Football Analytics Enthusiast  
-[LinkedIn](your-linkedin) | [GitHub](your-github)
+SARANG S WARRIER
+Data Analytics Student | Football Enthusiast  
+[LinkedIn](https://www.linkedin.com/in/sarangswarrier/) | [GitHub](https://github.com/sarangswarrierr)
 
 ---
 
